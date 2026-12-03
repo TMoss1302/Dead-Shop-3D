@@ -5206,13 +5206,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 398855875}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 26.66, y: 1.59, z: 51.598774}
+  m_LocalRotation: {x: 0, y: 0.99984777, z: -0, w: -0.017452264}
+  m_LocalPosition: {x: 18.79, y: 0.54, z: 57.32}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 182, z: 0}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -9026,12 +9026,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 56aaa6546c02249a2be983a0c3018829, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  doorToBarricade: {fileID: 1329176966}
-  weaponStation: {fileID: 0}
+  doorToBarricade: {fileID: 0}
+  weaponStation: {fileID: 1588631011}
   weaponInHand: {fileID: 0}
-  attackRange: 15
-  fireRate: 1.2
-  damage: 25
+  attackRange: 29.5
+  fireRate: 3.44
+  damage: 40.1
+  fieldOfViewAngle: 101
   zombieLayer:
     serializedVersion: 2
     m_Bits: 8
@@ -10874,7 +10875,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2461632114653389740, guid: 418549c423a213342987713be721f449, type: 3}
       propertyPath: m_Name
-      value: InsurgentUrban
+      value: Guy With Hat
       objectReference: {fileID: 0}
     - target: {fileID: 2461632114653389740, guid: 418549c423a213342987713be721f449, type: 3}
       propertyPath: m_TagString
@@ -18906,6 +18907,7 @@ MonoBehaviour:
   attackRange: 15
   fireRate: 1.2
   damage: 25
+  fieldOfViewAngle: 60
   zombieLayer:
     serializedVersion: 2
     m_Bits: 0
@@ -25788,14 +25790,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   doorToBarricade: {fileID: 0}
-  weaponStation: {fileID: 0}
+  weaponStation: {fileID: 1588631011}
   weaponInHand: {fileID: 0}
   attackRange: 15
   fireRate: 1.2
   damage: 25
+  fieldOfViewAngle: 60
   zombieLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
 --- !u!114 &1496249320
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26223,14 +26226,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   doorToBarricade: {fileID: 0}
-  weaponStation: {fileID: 0}
+  weaponStation: {fileID: 1588631011}
   weaponInHand: {fileID: 0}
   attackRange: 15
   fireRate: 1.2
   damage: 25
+  fieldOfViewAngle: 60
   zombieLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
 --- !u!114 &1550021750
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26394,6 +26398,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: d61b66c1a6f31a3448c7945603495569, type: 3}
   m_PrefabInstance: {fileID: 191867709}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1588631010
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1588631011}
+  m_Layer: 0
+  m_Name: WeaponStation_1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1588631011
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588631010}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.9998375, z: -0, w: -0.01802827}
+  m_LocalPosition: {x: 18.79, y: 0.54, z: 57.32}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 182.066, z: 0}
 --- !u!1001 &1593094901
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27731,14 +27766,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   doorToBarricade: {fileID: 0}
-  weaponStation: {fileID: 0}
+  weaponStation: {fileID: 1588631011}
   weaponInHand: {fileID: 0}
   attackRange: 15
   fireRate: 1.2
   damage: 25
+  fieldOfViewAngle: 60
   zombieLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
 --- !u!114 &1684666865
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32974,14 +33010,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   doorToBarricade: {fileID: 0}
-  weaponStation: {fileID: 0}
+  weaponStation: {fileID: 1588631011}
   weaponInHand: {fileID: 0}
   attackRange: 15
   fireRate: 1.2
   damage: 25
+  fieldOfViewAngle: 60
   zombieLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
 --- !u!114 &1998347270
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32994,8 +33031,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2e05eebcda474ffda958365622d13ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 100
-  currentHealth: -2.62
+  maxHealth: 20
+  currentHealth: 0
   healthBarFill: {fileID: 273569695}
   healthBarCanvas: {fileID: 999943185}
   barHeightOffset: 2.1
@@ -33567,6 +33604,18 @@ PrefabInstance:
       propertyPath: healthBarCanvas
       value: 
       objectReference: {fileID: 999943185}
+    - target: {fileID: 6384802867175076672, guid: c7bcbed7f2759b3468c9deb0b2e59857, type: 3}
+      propertyPath: weaponStation
+      value: 
+      objectReference: {fileID: 1588631011}
+    - target: {fileID: 6384802867175076672, guid: c7bcbed7f2759b3468c9deb0b2e59857, type: 3}
+      propertyPath: doorToBarricade
+      value: 
+      objectReference: {fileID: 1329176966}
+    - target: {fileID: 6384802867175076672, guid: c7bcbed7f2759b3468c9deb0b2e59857, type: 3}
+      propertyPath: zombieLayer.m_Bits
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 6498442600388144272, guid: c7bcbed7f2759b3468c9deb0b2e59857, type: 3}
       propertyPath: m_LocalPosition.x
       value: 27.6
@@ -35136,14 +35185,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   doorToBarricade: {fileID: 1329176966}
-  weaponStation: {fileID: 0}
+  weaponStation: {fileID: 1588631011}
   weaponInHand: {fileID: 1276910560}
   attackRange: 15
   fireRate: 1.2
   damage: 25
+  fieldOfViewAngle: 60
   zombieLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
 --- !u!114 &2101724999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36451,3 +36501,4 @@ SceneRoots:
   - {fileID: 894666355}
   - {fileID: 2112505533}
   - {fileID: 1444607676}
+  - {fileID: 1588631011}
